@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+state/
+*.log
+.venv/
+venv/
+*.mp3
+*.png
+node_modules/
